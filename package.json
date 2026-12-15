@@ -1,0 +1,16 @@
+{
+  "name": "402-orbit",
+  "version": "1.0.0",
+  "description": "HTTP 402 pay-per-request API gateway for AI agents, settled in XLM on Stellar testnet",
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node agent-client.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
